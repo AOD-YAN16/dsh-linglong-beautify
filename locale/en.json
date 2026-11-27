@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Linglong skin",
+    "description": "Repaints the DSH Web interface with three soft palettes: Dawn cherry, Moon white and Celadon, each with a light and a dark half. Bloom, paper grain and drifting petals each toggle independently in Settings > Plugins > 玲珑美化 (Linglong beautify), the sidebar logo can become a four-petal blossom, and petal density and speed are adjustable. Changes apply immediately and are saved on this machine; disabling or removing the plugin restores the original colours. Web GUI only; the minimize/maximize/close buttons at the top-right are native window controls that a page theme cannot recolour.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,8 @@
+# 玲珑美化：一个 Host + Client 的皮肤插件。
+#
+# Host 半边不产生任何 UI，只负责把设置页的偏好存到
+# $DSH_HOME/linglong-beautify.json，并注册 /linglong-beautify 读写口。
+# 配色、装饰、侧栏小花都在 Client 半边完成。
+- insert:
+    - id: linglong-beautify
+      name: 'dsh-linglong-beautify'
